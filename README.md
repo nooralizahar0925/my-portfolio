@@ -1,6 +1,6 @@
 # Noor Alizah Afifah R — Portfolio
 
-A responsive portfolio built with React, TypeScript, and Vite. Includes 30 projects, searchable project and technology filters, grid/index views, accessible project dialogs, interactive toolkit tiles, pointer-responsive screenshot cards, scroll reveals, career history, Solusi Proteksi Mandiri, and direct WhatsApp, email, LinkedIn, and GitHub links. Motion respects reduced-motion preferences. No contact form or backend.
+A responsive portfolio built with React, TypeScript, and Vite. Includes 31 projects, searchable project and technology filters, grid/index views, accessible project dialogs, interactive toolkit tiles, pointer-responsive screenshot cards, scroll reveals, career history, Solusi Proteksi Mandiri, and direct WhatsApp, email, LinkedIn, and GitHub links. Motion respects reduced-motion preferences. No contact form or backend.
 
 ## Run locally
 
@@ -68,3 +68,5 @@ SkinPen is presented as one project with the International site as its primary l
 Vantris Energy is listed under maintenance for Bonsey Jaden / CUE Group. Its screenshot and visible technology stack were checked against [the current public website](https://vantrisenergy.com/) in November 2026.
 
 Welbilt Asia projects: [Koldtech](https://www.koldtech-welbilt.com/) and [Fabristeel](https://www.fabristeel.kitchen/), Main Developer at Mediatropy, listed for 2026. Screenshots captured in December 2026. Technology evidence includes custom WordPress theme paths, Tailwind CSS in theme stylesheets, native JavaScript filtering/carousels/scroll effects, Contact Form 7, reCAPTCHA, intl-tel-input on contact pages, Google analytics scripts, and CDN-hosted assets. Fabristeel also uses Canvas 2D for its animated background.
+
+MarOps SubHub: Main Developer at Mediatropy, listed for 2026. Production features and the example-data overview screenshot were reviewed in the supplied feature guide in December 2026. Public frontend assets confirm React, Vite, Tailwind CSS, Recharts, Quill, and REST API calls; Amazon S3 and workflow capabilities are described in the guide.
