@@ -1,6 +1,6 @@
 # Noor Alizah Afifah R — Portfolio
 
-A responsive portfolio built with React, TypeScript, and Vite. Includes 28 projects, searchable project and technology filters, grid/index views, accessible project dialogs, interactive toolkit tiles, pointer-responsive screenshot cards, scroll reveals, career history, Solusi Proteksi Mandiri, and direct WhatsApp, email, LinkedIn, and GitHub links. Motion respects reduced-motion preferences. No contact form or backend.
+A responsive portfolio built with React, TypeScript, and Vite. Includes 30 projects, searchable project and technology filters, grid/index views, accessible project dialogs, interactive toolkit tiles, pointer-responsive screenshot cards, scroll reveals, career history, Solusi Proteksi Mandiri, and direct WhatsApp, email, LinkedIn, and GitHub links. Motion respects reduced-motion preferences. No contact form or backend.
 
 ## Run locally
 
@@ -42,7 +42,7 @@ See [SEO.md](SEO.md) for the implemented settings and Google Search Console veri
 
 Vercel Web Analytics is integrated using `@vercel/analytics/react`. The shared app includes one `<Analytics />` component, compatible with the prerendered build. The Vercel dashboard framework selector should be **React** for this project. Visitor and page-view data is available in the project's Analytics tab after deployment and site visits. No API key or environment variable is required.
 
-Public website links point to the current live sites, which may have changed since the listed engagement. Public projects use locally stored screenshots of the current live websites in `public/projects/`, captured in November 2026 and compressed as WebP. Internal projects without public access use labeled illustrative artwork.
+Public website links point to the current live sites, which may have changed since the listed engagement. Public projects use locally stored screenshots of the current live websites in `public/projects/`, captured in November and December 2026 and compressed as WebP. Internal projects without public access use labeled illustrative artwork.
 
 ## Content references
 
@@ -66,3 +66,5 @@ Google Fonts provides optional typography; system fonts are the fallback if it i
 SkinPen is presented as one project with the International site as its primary link and Ireland, UK, and Germany in the project details. Technologies were checked against the four public sites in November 2026; Calendly was observed on the Ireland and Germany sites.
 
 Vantris Energy is listed under maintenance for Bonsey Jaden / CUE Group. Its screenshot and visible technology stack were checked against [the current public website](https://vantrisenergy.com/) in November 2026.
+
+Welbilt Asia projects: [Koldtech](https://www.koldtech-welbilt.com/) and [Fabristeel](https://www.fabristeel.kitchen/), Main Developer at Mediatropy, listed for 2026. Screenshots captured in December 2026. Technology evidence includes custom WordPress theme paths, Tailwind CSS in theme stylesheets, native JavaScript filtering/carousels/scroll effects, Contact Form 7, reCAPTCHA, intl-tel-input on contact pages, Google analytics scripts, and CDN-hosted assets. Fabristeel also uses Canvas 2D for its animated background.
