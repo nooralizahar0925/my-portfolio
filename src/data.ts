@@ -1457,3 +1457,16 @@ export const companyBrands: Record<string, { logo: string; url: string; classNam
   'Bonsey Jaden': { logo: '/companies/bonseyjaden.webp', url: 'https://www.linkedin.com/company/bonsey-jaden/' },
   'PT. Jala Lintas Media': { logo: '/companies/jlm.webp', url: 'https://jlm.net.id/', className: 'brand-jlm' },
 };
+
+
+export const hobbyProjects = [
+  {
+    id: 'encore-chess',
+    name: 'Encore Chess',
+    label: 'CHESS × IDOL FANDOM',
+    description: 'A fan-made chess game inspired by JKT48, set in a 3D theater arena. Choose your lineup, play against a bot at five difficulty levels, challenge a friend on the same device or online, or practise with the learning mode.',
+    features: ['3D theater arena', 'Solo & multiplayer', 'Chess learning mode'],
+    image: '/hobbies/encore-chess.webp',
+    url: 'https://48encore-chess.web.id/',
+  },
+];
