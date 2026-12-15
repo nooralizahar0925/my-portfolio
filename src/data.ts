@@ -760,8 +760,33 @@ export const projects: Project[] = [
     "image": "/projects/momentree.webp"
   },
   {
+    id: 'cetaphil-sg',
+    number: "16",
+    name: 'Cetaphil Singapore',
+    category: 'Maintenance',
+    description: 'Full website reskin and styling for Cetaphil Singapore’s skincare website on Salesforce Commerce Cloud.',
+    role: 'Maintainer',
+    context: 'Mediatropy',
+    year: '2026',
+    stack: {
+      'Platform': ['Salesforce Commerce Cloud'],
+      'Frontend': ['HTML', 'CSS', 'JavaScript', 'jQuery', 'Bootstrap', 'Slick Carousel'],
+      'Styling': ['Website reskin', 'Responsive styling', 'Component styling'],
+      'Site integrations': ['Google Tag Manager', 'OneTrust'],
+    },
+    tags: ['Salesforce Commerce Cloud', 'HTML', 'CSS', 'JavaScript', 'jQuery', 'Bootstrap', 'Slick Carousel', 'Website reskin', 'Responsive styling', 'Component styling', 'Google Tag Manager', 'OneTrust'],
+    contributions: [
+      'Full website reskin and frontend styling',
+      'Visual updates across existing page layouts and interface components',
+      'Responsive styling for desktop and mobile screens',
+    ],
+    detail: 'Full reskin and styling of Cetaphil Singapore’s Salesforce Commerce Cloud website, covering existing page layouts, interface components, and responsive presentation. The website brings together skincare products, product ranges, educational content, and store discovery.',
+    url: 'https://www.cetaphil.com.sg/',
+    image: '/projects/cetaphil-sg.webp',
+  },
+  {
     "id": "cetaphil",
-    "number": "16",
+    "number": "17",
     "name": "Cetaphil Friends Singapore",
     "category": "Brand & commerce",
     "description": "Maintenance of a customer rewards platform with skincare samples, receipt uploads, points, and campaigns.",
@@ -822,7 +847,7 @@ export const projects: Project[] = [
   },
   {
     "id": "jlm",
-    "number": "17",
+    "number": "18",
     "name": "Intranet JLM",
     "category": "Government & systems",
     "description": "An internal single sign-on platform connecting HR, service registration, helpdesk, reservations, support, and mobile APIs.",
@@ -888,7 +913,7 @@ export const projects: Project[] = [
   },
   {
     "id": "loan",
-    "number": "18",
+    "number": "19",
     "name": "Loan Management System",
     "category": "Government & systems",
     "description": "Loan management, monitoring, and evaluation system for a PUPR Ministry outsourcing engagement.",
@@ -942,7 +967,7 @@ export const projects: Project[] = [
   },
   {
     "id": "siva",
-    "number": "19",
+    "number": "20",
     "name": "SIVA Kemenperin",
     "category": "Government & systems",
     "description": "Web platform project for Indonesia’s Ministry of Industry.",
@@ -964,7 +989,7 @@ export const projects: Project[] = [
   },
   {
     "id": "pratista",
-    "number": "20",
+    "number": "21",
     "name": "Pratista Skincare Consultation",
     "category": "Brand & commerce",
     "description": "Company profile and online consultation website for Pratista Skincare.",
@@ -990,7 +1015,7 @@ export const projects: Project[] = [
   },
   {
     "id": "koin-mobile",
-    "number": "21",
+    "number": "22",
     "name": "KOIN Application",
     "category": "Mobile & platforms",
     "description": "Mobile application enabling store owners to browse and order products.",
@@ -1018,7 +1043,7 @@ export const projects: Project[] = [
   },
   {
     "id": "pos",
-    "number": "22",
+    "number": "23",
     "name": "KOIN Point of Sale",
     "category": "Government & systems",
     "description": "A web-based point-of-sale system for products, inventory, and sales, connected with internal ERP systems.",
@@ -1071,7 +1096,7 @@ export const projects: Project[] = [
   },
   {
     "id": "crm",
-    "number": "23",
+    "number": "24",
     "name": "Bank Jatim Training CRM",
     "category": "Government & systems",
     "description": "CRM training system built for Bank Jatim through an outsourcing engagement.",
@@ -1116,7 +1141,7 @@ export const projects: Project[] = [
   {
     "id": "americanstandard",
     "image": "/projects/americanstandard.webp",
-    "number": "24",
+    "number": "25",
     "name": "American Standard APAC",
     "category": "Maintenance",
     "description": "Maintenance of the regional American Standard website on Craft CMS.",
@@ -1149,7 +1174,7 @@ export const projects: Project[] = [
   {
     "id": "airselangor",
     "image": "/projects/airselangor.webp",
-    "number": "25",
+    "number": "26",
     "name": "Air Selangor",
     "category": "Maintenance",
     "description": "Maintenance of Air Selangor’s WordPress website during my agency engagement.",
@@ -1184,7 +1209,7 @@ export const projects: Project[] = [
   {
     "id": "everise",
     "image": "/projects/everise.webp",
-    "number": "26",
+    "number": "27",
     "name": "Everise",
     "category": "Maintenance",
     "description": "Maintenance work on the Everise corporate WordPress website.",
@@ -1217,7 +1242,7 @@ export const projects: Project[] = [
   },
   {
     id: 'vantris',
-    number: "27",
+    number: "28",
     name: 'Vantris Energy',
     category: 'Maintenance',
     description: 'Maintenance of the corporate WordPress website during my engagements with Bonsey Jaden and CUE Group.',
@@ -1239,7 +1264,7 @@ export const projects: Project[] = [
   {
     "id": "misc",
     "image": "/projects/misc.webp",
-    "number": "28",
+    "number": "29",
     "name": "MISC Group",
     "category": "Maintenance",
     "description": "Maintenance of an enterprise corporate website on Umbraco CMS.",
@@ -1272,7 +1297,7 @@ export const projects: Project[] = [
   },
   {
     "id": "wer4pets",
-    "number": "29",
+    "number": "30",
     "name": "WeR4Pets / PEDIGREE® App",
     "category": "Mobile & platforms",
     "description": "Maintenance of the PEDIGREE® (WeR4Pets) mobile app and its backend using React Native and Express.",
@@ -1307,7 +1332,7 @@ export const projects: Project[] = [
   },
   {
     "id": "e-archive",
-    "number": "30",
+    "number": "31",
     "name": "PUPR E-Archive",
     "category": "Government & systems",
     "description": "Electronic archive system developed for a PUPR Ministry outsourcing engagement.",
@@ -1351,7 +1376,7 @@ export const projects: Project[] = [
   },
   {
     "id": "natieva",
-    "number": "31",
+    "number": "32",
     "name": "Natieva In-house Website",
     "category": "Brand & commerce",
     "description": "In-house website development for PT. Natieva Global Internasional.",

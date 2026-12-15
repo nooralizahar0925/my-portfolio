@@ -1,6 +1,6 @@
 # Noor Alizah Afifah R — Portfolio
 
-A responsive portfolio built with React, TypeScript, and Vite. Includes 31 projects, searchable project and technology filters, grid/index views, accessible project dialogs, interactive toolkit tiles, pointer-responsive screenshot cards, scroll reveals, career history, Solusi Proteksi Mandiri, and direct WhatsApp, email, LinkedIn, and GitHub links. Motion respects reduced-motion preferences. No contact form or backend.
+A responsive portfolio built with React, TypeScript, and Vite. Includes 32 projects, searchable project and technology filters, grid/index views, accessible project dialogs, interactive toolkit tiles, pointer-responsive screenshot cards, scroll reveals, career history, Solusi Proteksi Mandiri, and direct WhatsApp, email, LinkedIn, and GitHub links. Motion respects reduced-motion preferences. No contact form or backend.
 
 ## Run locally
 
@@ -72,3 +72,5 @@ Welbilt Asia projects: [Koldtech](https://www.koldtech-welbilt.com/) and [Fabris
 MarOps SubHub: Main Developer at Mediatropy, listed for 2026. Production features and the example-data overview screenshot were reviewed in the supplied feature guide in December 2026. Public frontend assets confirm React, Vite, Tailwind CSS, Recharts, Quill, and REST API calls; Amazon S3 and workflow capabilities are described in the guide.
 
 The Hobby section lists personal interests and free-time creations separately from client work. Its first game is [Encore Chess](https://48encore-chess.web.id/), a JKT48-inspired chess fan game with a 3D arena, solo and multiplayer modes, and a learning mode. The screenshot was captured from the live game in December 2026. Add future creations to `hobbyProjects` in `src/data.ts`.
+
+Cetaphil Singapore: Maintainer at Mediatropy, full website reskin and styling, listed for 2026. Public site assets checked in December 2026 show Salesforce Commerce Cloud (Demandware), jQuery, Bootstrap, Slick Carousel, Google Tag Manager, and OneTrust. Listed integrations describe the existing site; the project contribution is reskinning and frontend styling.
