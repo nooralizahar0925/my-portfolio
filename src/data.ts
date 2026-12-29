@@ -30,8 +30,34 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'kut-collection',
+    number: "01",
+    name: 'KUT Collection Dashboard',
+    category: 'Mobile & platforms',
+    description: 'An insurance brokerage dashboard for tracking invoices, matching payments to policies, and monitoring overdue balances across branches.',
+    role: 'Freelance Developer',
+    context: 'Solusi Proteksi Mandiri',
+    year: '2026',
+    stack: {
+      'Frontend': ['React', 'JavaScript', 'HTML', 'CSS', 'Recharts'],
+      'Reporting': ['Data visualization', 'Excel export', 'PDF invoices'],
+      'Platform': ['Role-based access control', 'Approval workflows', 'Payment reconciliation'],
+    },
+    tags: ['React', 'JavaScript', 'HTML', 'CSS', 'Recharts', 'Data visualization', 'Excel export', 'PDF invoices', 'Role-based access control', 'Approval workflows', 'Payment reconciliation'],
+    contributions: [
+      'Policy entry, document uploads, and invoice review and approval',
+      'Payment allocation, receipt validation, and deposit tracking',
+      'Branch-level access controls and reports on overdue balances',
+    ],
+    detail: 'A collections dashboard for PT Krida Upaya Tunggal Pialang Asuransi. Collectors enter policy details and upload supporting documents for review. Once invoices are issued, finance teams can match incoming payments to policies, verify deposits, and review outstanding balances by branch and insurer.',
+    url: 'https://collection.kutbrokers.com/',
+    urlLabel: 'Dashboard sign-in',
+    image: '/projects/kut-collection.webp',
+    note: 'Access is restricted to authorized users. The preview shows the public sign-in page.',
+  },
+  {
     "id": "sapa",
-    "number": "01",
+    "number": "02",
     "name": "SAPA Gampong / Gampong Blang Digital",
     "category": "Mobile & platforms",
     "description": "A resident mobile app, village administration dashboard, and API for letter requests, public information, and community services.",
@@ -113,7 +139,7 @@ export const projects: Project[] = [
   },
   {
     id: 'subhub',
-    number: "02",
+    number: "03",
     name: 'MarOps SubHub',
     category: 'Mobile & platforms',
     description: 'A campaign operations platform for preparing email assets, coordinating proof and approval workflows, and managing campaign archives, templates, and media.',
@@ -141,7 +167,7 @@ export const projects: Project[] = [
   },
   {
     id: 'koldtech',
-    number: "03",
+    number: "04",
     name: 'Koldtech — Welbilt Asia',
     category: 'Brand & commerce',
     description: 'A custom WordPress website for Welbilt Asia’s Koldtech brand, with refrigeration product discovery, project references, and enquiry forms.',
@@ -167,7 +193,7 @@ export const projects: Project[] = [
   },
   {
     id: 'fabristeel',
-    number: "04",
+    number: "05",
     name: 'Fabristeel — Welbilt Asia',
     category: 'Brand & commerce',
     description: 'A custom WordPress website for Welbilt Asia’s Fabristeel brand, showcasing commercial kitchen solutions, products, services, and project portfolios.',
@@ -193,7 +219,7 @@ export const projects: Project[] = [
   },
   {
     id: 'skinpen',
-    number: "05",
+    number: "06",
     name: 'SkinPen International',
     category: 'Brand & commerce',
     description: 'WordPress development, new features, and ongoing maintenance for SkinPen’s international website and regional sites in Ireland, the UK, and Germany.',
@@ -225,7 +251,7 @@ export const projects: Project[] = [
   },
   {
     "id": "hellomatcha",
-    "number": "06",
+    "number": "07",
     "name": "Hello Matcha",
     "category": "Brand & commerce",
     "description": "Custom WordPress website for a Singapore matcha brand, with product discovery, education, and a responsive editorial layout.",
@@ -277,7 +303,7 @@ export const projects: Project[] = [
   },
   {
     "id": "ntu",
-    "number": "07",
+    "number": "08",
     "name": "NTU College of Engineering",
     "category": "Education & research",
     "description": "Sitefinity development for NTU’s College of Engineering and five school websites, presenting programmes, research, news, and institutional content.",
@@ -327,7 +353,7 @@ export const projects: Project[] = [
   },
   {
     "id": "nanofab",
-    "number": "08",
+    "number": "09",
     "name": "NTU Nanofab",
     "category": "Education & research",
     "description": "A custom WordPress website for nanofabrication facilities, equipment, research capabilities, and facility access.",
@@ -381,7 +407,7 @@ export const projects: Project[] = [
   },
   {
     "id": "kandooma",
-    "number": "09",
+    "number": "10",
     "name": "Holiday Inn Resort Kandooma",
     "category": "Hospitality",
     "description": "A resort website with custom WordPress development, scroll animation, booking widgets, and marketing integrations.",
@@ -439,7 +465,7 @@ export const projects: Project[] = [
   },
   {
     "id": "gili",
-    "number": "10",
+    "number": "11",
     "name": "Gili Lankanfushi",
     "category": "Hospitality",
     "description": "WordPress development for the Maldives resort, including custom content blocks, SEO, analytics, and booking integrations.",
@@ -512,7 +538,7 @@ export const projects: Project[] = [
   {
     "id": "dso",
     "image": "/projects/dso.webp",
-    "number": "11",
+    "number": "12",
     "name": "DSO National Laboratories — DSO50",
     "category": "Education & research",
     "description": "Frontend support for the commemorative website telling the story of DSO’s 50 years of defence research.",
@@ -547,7 +573,7 @@ export const projects: Project[] = [
   {
     "id": "join-dso",
     "image": "/projects/join-dso.webp",
-    "number": "12",
+    "number": "13",
     "name": "DSO Career Hub — Join DSO",
     "category": "Education & research",
     "description": "Recruitment website for DSO National Laboratories, with careers, scholarships, internships, and stories.",
@@ -594,7 +620,7 @@ export const projects: Project[] = [
   },
   {
     "id": "firstskool",
-    "number": "13",
+    "number": "14",
     "name": "My First Skool",
     "category": "Education & research",
     "description": "Preschool website development with CMS customisation, animation, SEO, and marketing integration.",
@@ -653,7 +679,7 @@ export const projects: Project[] = [
   {
     "id": "pmis",
     "image": "/projects/pmis.webp",
-    "number": "14",
+    "number": "15",
     "name": "PMIS — SISDA",
     "category": "Government & systems",
     "description": "Project management information system for monitoring loan-funded water-resource projects, progress, and reporting.",
@@ -698,7 +724,7 @@ export const projects: Project[] = [
   },
   {
     "id": "momentree",
-    "number": "15",
+    "number": "16",
     "name": "Momentree",
     "category": "Brand & commerce",
     "description": "A Laravel-based digital invitation platform with custom invitation experiences, RSVP workflows, and payment integration.",
@@ -761,7 +787,7 @@ export const projects: Project[] = [
   },
   {
     id: 'cetaphil-sg',
-    number: "16",
+    number: "17",
     name: 'Cetaphil Singapore',
     category: 'Maintenance',
     description: 'Full website reskin and styling for Cetaphil Singapore’s skincare website on Salesforce Commerce Cloud.',
@@ -786,7 +812,7 @@ export const projects: Project[] = [
   },
   {
     "id": "cetaphil",
-    "number": "17",
+    "number": "18",
     "name": "Cetaphil Friends Singapore",
     "category": "Brand & commerce",
     "description": "Maintenance of a customer rewards platform with skincare samples, receipt uploads, points, and campaigns.",
@@ -847,7 +873,7 @@ export const projects: Project[] = [
   },
   {
     "id": "jlm",
-    "number": "18",
+    "number": "19",
     "name": "Intranet JLM",
     "category": "Government & systems",
     "description": "An internal single sign-on platform connecting HR, service registration, helpdesk, reservations, support, and mobile APIs.",
@@ -913,7 +939,7 @@ export const projects: Project[] = [
   },
   {
     "id": "loan",
-    "number": "19",
+    "number": "20",
     "name": "Loan Management System",
     "category": "Government & systems",
     "description": "Loan management, monitoring, and evaluation system for a PUPR Ministry outsourcing engagement.",
@@ -967,7 +993,7 @@ export const projects: Project[] = [
   },
   {
     "id": "siva",
-    "number": "20",
+    "number": "21",
     "name": "SIVA Kemenperin",
     "category": "Government & systems",
     "description": "Web platform project for Indonesia’s Ministry of Industry.",
@@ -989,7 +1015,7 @@ export const projects: Project[] = [
   },
   {
     "id": "pratista",
-    "number": "21",
+    "number": "22",
     "name": "Pratista Skincare Consultation",
     "category": "Brand & commerce",
     "description": "Company profile and online consultation website for Pratista Skincare.",
@@ -1015,7 +1041,7 @@ export const projects: Project[] = [
   },
   {
     "id": "koin-mobile",
-    "number": "22",
+    "number": "23",
     "name": "KOIN Application",
     "category": "Mobile & platforms",
     "description": "Mobile application enabling store owners to browse and order products.",
@@ -1043,7 +1069,7 @@ export const projects: Project[] = [
   },
   {
     "id": "pos",
-    "number": "23",
+    "number": "24",
     "name": "KOIN Point of Sale",
     "category": "Government & systems",
     "description": "A web-based point-of-sale system for products, inventory, and sales, connected with internal ERP systems.",
@@ -1096,7 +1122,7 @@ export const projects: Project[] = [
   },
   {
     "id": "crm",
-    "number": "24",
+    "number": "25",
     "name": "Bank Jatim Training CRM",
     "category": "Government & systems",
     "description": "CRM training system built for Bank Jatim through an outsourcing engagement.",
@@ -1141,7 +1167,7 @@ export const projects: Project[] = [
   {
     "id": "americanstandard",
     "image": "/projects/americanstandard.webp",
-    "number": "25",
+    "number": "26",
     "name": "American Standard APAC",
     "category": "Maintenance",
     "description": "Maintenance of the regional American Standard website on Craft CMS.",
@@ -1174,7 +1200,7 @@ export const projects: Project[] = [
   {
     "id": "airselangor",
     "image": "/projects/airselangor.webp",
-    "number": "26",
+    "number": "27",
     "name": "Air Selangor",
     "category": "Maintenance",
     "description": "Maintenance of Air Selangor’s WordPress website during my agency engagement.",
@@ -1209,7 +1235,7 @@ export const projects: Project[] = [
   {
     "id": "everise",
     "image": "/projects/everise.webp",
-    "number": "27",
+    "number": "28",
     "name": "Everise",
     "category": "Maintenance",
     "description": "Maintenance work on the Everise corporate WordPress website.",
@@ -1242,7 +1268,7 @@ export const projects: Project[] = [
   },
   {
     id: 'vantris',
-    number: "28",
+    number: "29",
     name: 'Vantris Energy',
     category: 'Maintenance',
     description: 'Maintenance of the corporate WordPress website during my engagements with Bonsey Jaden and CUE Group.',
@@ -1264,7 +1290,7 @@ export const projects: Project[] = [
   {
     "id": "misc",
     "image": "/projects/misc.webp",
-    "number": "29",
+    "number": "30",
     "name": "MISC Group",
     "category": "Maintenance",
     "description": "Maintenance of an enterprise corporate website on Umbraco CMS.",
@@ -1297,7 +1323,7 @@ export const projects: Project[] = [
   },
   {
     "id": "wer4pets",
-    "number": "30",
+    "number": "31",
     "name": "WeR4Pets / PEDIGREE® App",
     "category": "Mobile & platforms",
     "description": "Maintenance of the PEDIGREE® (WeR4Pets) mobile app and its backend using React Native and Express.",
@@ -1332,7 +1358,7 @@ export const projects: Project[] = [
   },
   {
     "id": "e-archive",
-    "number": "31",
+    "number": "32",
     "name": "PUPR E-Archive",
     "category": "Government & systems",
     "description": "Electronic archive system developed for a PUPR Ministry outsourcing engagement.",
@@ -1376,7 +1402,7 @@ export const projects: Project[] = [
   },
   {
     "id": "natieva",
-    "number": "32",
+    "number": "33",
     "name": "Natieva In-house Website",
     "category": "Brand & commerce",
     "description": "In-house website development for PT. Natieva Global Internasional.",
